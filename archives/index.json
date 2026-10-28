@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0287101",
+    "fetchedAt": "2026-10-28T12:34:10.725Z",
+    "file": "2026-10-28T12-34-10-725Z_journals.plos.org-plosone-article.html",
+    "sha256": "859d0cbc2af3232615de3b19251757e6a37be62e76dfe064e21a7b21e7c07d9b",
+    "httpStatus": 200,
+    "byteLength": 214535,
+    "otsFile": "2026-10-28T12-34-10-725Z_journals.plos.org-plosone-article.html.ots"
+  },
+  {
     "url": "https://24-blog.github.io/demo/",
     "fetchedAt": "2026-09-19T21:40:44.749Z",
     "file": "2026-09-19T21-40-44-749Z_24-blog.github.io-demo.html",
