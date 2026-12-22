@@ -44,7 +44,7 @@ WebページのURL・取得日時・保存データ(HTML)・SHA-256ハッシュ�
    `url` にアーカイブしたいページのURLを入力して実行する。
    
 4. 実行が完了すると:
-   - `archives/` 配下に取得したHTMLをUTF-8変換し、<base>タグとCSPなどを追加して保存する。(スクリプトは実行されない)
+   - `archives/` 配下に取得したHTMLをUTF-8変換し、`<base>`タグとCSPなどを追加して保存する。(スクリプトは実行されない)
    - `archives/index.json` に以下のメタデータが追記される。
      - `url`: 取得元URL
      - `fetchedAt`: 取得日時(UTC, ISO8601)
@@ -64,7 +64,7 @@ WebページのURL・取得日時・保存データ(HTML)・SHA-256ハッシュ�
 shasum -a 256 archives/<ファイル名>.html
 ```
 
-`archives/index.json` に記録された `sha256` の値と一致すれば取得時点のデータと同一であることが確認できる。
+`archives/index.json` に記録された `sha256` の値と一致すれば保存時に記録したファイルと同一であることが確認できる。
 
 ## OpenTimestampsによる第三者タイムスタンプ
 
